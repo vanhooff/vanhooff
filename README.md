@@ -10,7 +10,6 @@ Based in Alicante region, Spain, I specialize in developing scalable web applica
 - Frontend: HTML5, CSS3, JavaScript, PHP Blade, Vue.js, React (TSX/JSX)
 - Backend: PHP, Node.js
 - Database Management: MySQL, SQLite
-- Version Control: Git
 
 ## Professional Experience
 
