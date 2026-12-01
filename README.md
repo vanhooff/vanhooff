@@ -1,46 +1,26 @@
-# Sander van Hooff
-## Full-Stack Developer & Technology Consultant
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+  <img src="assets/banner-light.png" width="100%" alt="Alexander (Sander) van Hooff, Software Engineer">
+</picture>
 
-Based in Alicante region, Spain, I specialize in developing scalable web applications using modern technology stacks. With extensive experience in both frontend and backend development, I focus on creating efficient, secure, and maintainable solutions.
+I'm Sander, a Software Engineer with nearly two decades of experience, from the Netherlands and based in Alicante, Spain. I build custom SaaS, web applications and native apps, with a focus on performance and security.
 
-## Technical Expertise
+Since 2015 I've run [Vuewer](https://vuewer.com), a software engineering studio that builds websites, web applications and native mobile and desktop apps.
 
-**Core Technologies:**
-- TALL Stack (Tailwind CSS, Alpine.js, Laravel, Livewire)
-- Frontend: HTML5, CSS3, JavaScript, PHP Blade, Vue.js, React (TSX/JSX)
-- Backend: PHP, Node.js
-- Database Management: MySQL, SQLite
+### Latest products
 
-## Professional Experience
+**[Camerture](https://camerture.com)**<br>A Mac menu bar app with the camera settings Apple left out. Tune exposure, color and skin tone on the built-in camera, Studio Display and iPhone, in every video app.
 
-**Founder & Lead Developer** - Vuewer
-- Leading development of innovative web solutions
-- Architecting scalable SaaS platforms
-- Managing technical infrastructure and security implementation
+**[Phrasey](https://phrasey.app)**<br>A flash card game for the 1000 Spanish sentences people actually say. In open beta.
 
-**Independent Technology Consultant**
-- Providing expert web development services
-- Contributing to open-source projects
-- Delivering custom SaaS solutions
+### Stack
 
-## Current Projects
+- **Preferred:** Tailwind CSS, Alpine.js, Laravel, Livewire
+- **Frontend:** HTML, CSS, JavaScript, Vue.js, React
+- **Backend:** PHP, Python, Node.js
+- **Native:** Swift, iOS, macOS
+- **Databases:** MySQL, SQLite
 
-I'm currently focused on:
-- Developing and scaling self-owned SaaS products
-- Optimizing application performance and user experience
-- Implementing advanced security protocols
-- Contributing to open-source initiatives
+### Contact
 
-## Professional Development
-- Continuous exploration of emerging technologies
-- Regular contributions to technical communities
-- Focus on scalable architecture and best practices
-
-## Contact Information
-- Website: [sandervanhooff.com](https://sandervanhooff.com)
-- Twitter: [@sandervanhooff](https://x.com/sandervanhooff)
-- Email: mail@sandervanhooff.com
-
-![GitHub Statistics](https://github-readme-stats.vercel.app/api?username=vanhooff&show_icons=true&theme=graywhite)
-
-More [About me →](https://sandervanhooff.com)
+[sandervanhooff.com](https://sandervanhooff.com) &nbsp;·&nbsp; [X](https://x.com/sandervanhooff) &nbsp;·&nbsp; [mail@sandervanhooff.com](mailto:mail@sandervanhooff.com)
